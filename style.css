@@ -1,0 +1,648 @@
+/* PENGATURAN DASAR */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+html {
+    scroll-padding-top: 65px;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    background-color: #FFF8EF;
+    color: #3E3026;
+    line-height: 1.7;
+}
+
+h1, h2, h3, h4, .logo {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* NAVIGASI */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 5%;
+    background-color: #5e431b;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 10px rgba(45, 30, 15, 0.15);
+}
+
+.logo {
+    font-size: 23px;
+    color: white;
+}
+
+.logo span {
+    color: #D9B48F;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+    padding-bottom: 4px;
+    border-bottom: 2px solid transparent;
+}
+
+.nav-menu a:hover,
+.nav-menu a.active {
+    color: #D9B48F;
+    border-bottom: 2px solid #D9B48F;
+}
+
+/* GAMBAR UTAMA */
+.hero {
+    min-height: 560px;
+    display: flex;
+    align-items: center;
+    padding: 80px 10%;
+    background-image: url('images/awal2.png');
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.subjudul {
+    color: #D9B48F;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: #A47750;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #795333;
+}
+
+/* JUDUL SECTION UMUM */
+.section-title {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-title > p {
+    color: #A47750;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.section-title h2 {
+    color: #593923;
+    font-size: 32px;
+    margin: 8px 0 12px;
+}
+
+.section-title .intro-text,
+.section-title span {
+    display: block;
+    max-width: 850px;
+    margin: 0 auto;
+    color: #78685B;
+    font-size: 15px;
+}
+
+/* BAGIAN MAKANAN */
+.makanan {
+    padding: 75px 9%;
+}
+
+/* KARTU MAKANAN */
+.food-card {
+    display: grid;
+    grid-template-columns: 40% 60%;
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-bottom: 45px;
+    box-shadow: 0 4px 15px rgba(70, 45, 25, 0.10);
+    transition: 0.3s;
+}
+
+.food-card:hover {
+    box-shadow: 0 8px 22px rgba(70, 45, 25, 0.15);
+}
+
+.food-image img {
+    width: 100%;
+    height: 100%;
+    min-height: 350px;
+    object-fit: cover;
+    display: block;
+}
+
+.food-info {
+    padding: 30px;
+}
+
+.food-info h2 {
+    color: #593923;
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.deskripsi {
+    color: #78685B;
+    margin-bottom: 20px;
+}
+
+/* DETAIL MAKANAN */
+.detail {
+    display: none;
+    border-top: 1px solid #E7D9CA;
+    margin-top: 20px;
+    padding-top: 15px;
+}
+
+.detail h3 {
+    color: #795333;
+    font-size: 17px;
+    margin-top: 18px;
+    margin-bottom: 7px;
+}
+
+.detail p,
+.detail li {
+    color: #685749;
+    font-size: 14px;
+}
+
+.detail ul {
+    padding-left: 22px;
+}
+
+.detail-btn {
+    background-color: #795333;
+    color: white;
+    border: none;
+    padding: 11px 22px;
+    border-radius: 6px;
+    margin-top: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    font-family: 'Open Sans', sans-serif;
+}
+
+.detail-btn:hover {
+    background-color: #A47750;
+}
+
+/* =========================================
+   BAGIAN TEMPAT KULINER
+   ========================================= */
+.section-tempat {
+    padding: 75px 9%;
+    border-top: 1px solid #E7D9CA;
+}
+
+.filter-tempat {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 35px;
+}
+
+.filter-btn {
+    background-color: white;
+    color: #593923;
+    border: 1.5px solid #D9B48F;
+    padding: 8px 20px;
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+    font-family: 'Open Sans', sans-serif;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background-color: #5e431b;
+    color: white;
+    border-color: #5e431b;
+}
+
+.tempat-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.tempat-card {
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(70, 45, 25, 0.09);
+    border-top: 5px solid #A47750;
+    transition: transform 0.3s, box-shadow 0.3s;
+    display: flex;
+    flex-direction: column;
+}
+
+.tempat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 22px rgba(70, 45, 25, 0.15);
+}
+
+.tempat-header {
+    padding: 24px 24px 12px;
+}
+
+.badge-kategori {
+    display: inline-block;
+    background-color: #F6ECE0;
+    color: #795333;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 4px 12px;
+    border-radius: 20px;
+    margin-bottom: 10px;
+}
+
+.tempat-header h3 {
+    color: #593923;
+    font-size: 20px;
+}
+
+.tempat-body {
+    padding: 0 24px 26px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    flex: 1;
+}
+
+.tempat-desc {
+    color: #78685B;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.tempat-info {
+    list-style: none;
+    border-top: 1px solid #E7D9CA;
+    padding-top: 14px;
+    font-size: 13.5px;
+    color: #685749;
+}
+
+.tempat-info li {
+    margin-bottom: 6px;
+}
+
+.tempat-info strong {
+    color: #593923;
+}
+
+/* =========================================
+   BAGIAN OLEH-OLEH (KOTAK TIAP LOKASI)
+   ========================================= */
+.section-oleholeh {
+    padding: 75px 9%;
+    background-color: #F6ECE0;
+    border-top: 1px solid #E7D9CA;
+    border-bottom: 1px solid #E7D9CA;
+}
+
+.oleholeh-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px;
+}
+
+.oleholeh-card {
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(70, 45, 25, 0.09);
+    border-top: 5px solid #A47750;
+    transition: transform 0.3s, box-shadow 0.3s;
+    display: flex;
+    flex-direction: column;
+}
+
+.oleholeh-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 22px rgba(70, 45, 25, 0.15);
+}
+
+.oleholeh-header {
+    padding: 24px 24px 12px;
+}
+
+.oleholeh-header h3 {
+    color: #593923;
+    font-size: 20px;
+}
+
+.oleholeh-body {
+    padding: 0 24px 26px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    flex: 1;
+}
+
+.oleholeh-desc {
+    color: #78685B;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.oleholeh-info {
+    list-style: none;
+    border-top: 1px solid #E7D9CA;
+    padding-top: 14px;
+    font-size: 13.5px;
+    color: #685749;
+}
+
+.oleholeh-info li {
+    margin-bottom: 6px;
+}
+
+.oleholeh-info li:last-child {
+    margin-bottom: 0;
+}
+
+.oleholeh-info strong {
+    color: #593923;
+}
+
+.oleholeh-tambahan {
+    margin-top: 28px;
+}
+
+.oleholeh-tambahan:hover {
+    transform: none;
+}
+
+/* =========================================
+   BAGIAN ABOUT
+   ========================================= */
+.section-about {
+    padding: 75px 9%;
+}
+
+.about-nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+.about-tab-btn {
+    background-color: transparent;
+    color: #593923;
+    border: 1.5px solid #D9B48F;
+    padding: 10px 24px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+    font-family: 'Poppins', sans-serif;
+}
+
+.about-tab-btn:hover {
+    background-color: #F6ECE0;
+    border-color: #A47750;
+}
+
+.about-tab-btn.active {
+    background-color: #5e431b;
+    color: #FFF8EF;
+    border-color: #5e431b;
+    box-shadow: 0 4px 12px rgba(94, 67, 27, 0.2);
+}
+
+.about-tab-panel {
+    display: none;
+}
+
+.about-tab-panel.active {
+    display: block;
+}
+
+.about-container {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 40px;
+    align-items: center;
+    background-color: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(70, 45, 25, 0.08);
+}
+
+.about-story h3 {
+    color: #593923;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.about-story p {
+    color: #685749;
+    margin-bottom: 15px;
+    font-size: 15px;
+}
+
+.about-story strong {
+    color: #593923;
+}
+
+.about-list {
+    padding-left: 20px;
+    color: #685749;
+    font-size: 14.5px;
+    margin-top: 10px;
+}
+
+.about-list li {
+    margin-bottom: 8px;
+}
+
+.about-list strong {
+    color: #593923;
+}
+
+.about-pillars {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.pillar-item {
+    background-color: #FFF8EF;
+    padding: 18px 22px;
+    border-radius: 10px;
+    border-left: 4px solid #A47750;
+}
+
+.pillar-item h4 {
+    color: #593923;
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.pillar-item p {
+    color: #78685B;
+    font-size: 13.5px;
+}
+
+.btn-gform {
+    margin-top: 18px;
+    padding: 8px 16px;
+    font-size: 13px;
+    font-weight: 600;
+    background-color: #5e431b;
+}
+
+.btn-gform:hover {
+    background-color: #795333;
+}
+
+/* FOOTER */
+footer {
+    background-color: #593923;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+footer h3 {
+    color: #D9B48F;
+    font-size: 23px;
+    margin-bottom: 8px;
+}
+
+.copyright {
+    font-size: 13px;
+    color: #D9C8B8;
+    margin-top: 15px;
+}
+
+/* TABLET */
+@media (max-width: 900px) {
+    .food-card {
+        grid-template-columns: 1fr;
+    }
+
+    .food-image img {
+        height: 300px;
+        min-height: 0;
+    }
+
+    .tempat-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-container {
+        grid-template-columns: 1fr;
+        padding: 28px;
+    }
+}
+
+/* HP */
+@media (max-width: 768px) {
+    .oleholeh-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        gap: 12px;
+        padding: 15px 10px;
+    }
+
+    .nav-menu {
+        gap: 16px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav-menu a {
+        font-size: 12px;
+    }
+
+    .hero {
+        min-height: 450px;
+        padding: 45px 7%;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .makanan,
+    .section-tempat,
+    .section-oleholeh,
+    .section-about {
+        padding: 50px 6%;
+    }
+
+    .section-title h2 {
+        font-size: 25px;
+    }
+
+    .food-info {
+        padding: 22px;
+    }
+
+    .food-info h2 {
+        font-size: 21px;
+    }
+
+    .food-image img {
+        height: 230px;
+    }
+
+    .tempat-grid {
+        grid-template-columns: 1fr;
+    }
+}
